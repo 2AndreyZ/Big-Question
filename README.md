@@ -1,16 +1,16 @@
 # Dialectic
 
-**Continental Philosophy Agent Skills Quartet** — 欧陆哲学四大家（康德、黑格尔、海德格尔、萨特）AI 顾问技能集（公开纯文本版）。
+**Continental Philosophy Agent Skills Quintet** — 欧陆哲学五大家（康德、黑格尔、海德格尔、萨特、克尔凯郭尔）AI 顾问技能集（公开纯文本版）。
 
-将康德、黑格尔、海德格尔、萨特四位哲学家的经典著作体系，转化为四套可对话、可路由、可检验的冷峻剖析 Agent Skills。**拒绝鸡汤、拒绝情绪按摩、拒绝空洞口号**——通过先定界反问、再精准调用原著概念拆解处境，最终交付带真实代价的现实路径与可核验的原著出处。
+将康德、黑格尔、海德格尔、萨特、克尔凯郭尔五位哲学家的经典著作体系，转化为五套可对话、可路由、可检验的冷峻剖析 Agent Skills。**拒绝鸡汤、拒绝情绪按摩、拒绝空洞口号**——通过先定界反问、再精准调用原著概念拆解处境，最终交付带真实代价的现实路径与可核验的原著出处。
 
 > 本仓库仅包含纯 Markdown 格式的 Agent Skills 指令与结构化概念索引（总体积不足 200 KB），**不包含任何受版权保护的电子书原文件**。
 
 ---
 
-## 一眼分清：四个 Skill 各自解决什么问题？
+## 一眼分清：五个 Skill 各自解决什么问题？
 
-**康德审前提与义务，黑格尔剖结构与矛盾，海德格尔照存在与技术，萨特破自欺与脏手介入。**
+**康德审前提与义务，黑格尔剖结构与矛盾，海德格尔照存在与技术，萨特破自欺与脏手介入，克尔凯郭尔治审美倦怠、自我绝望与跨理性跃迁。**
 
 | Skill | 哲学底座 | 核心隐喻 | 专治哪类问题 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | **`hegel-dialectic-advisor`** | 黑格尔《精神现象学》《逻辑学Ⅰ–Ⅱ》《小逻辑》《历史哲学》《美学Ⅰ》《哲学史》（附卷章与 `§` 节号） | **辩证手术刀** | **模式 A（个人）**：关系/职场权力依附、又恨又离不开（主奴反转）、躺平犬儒、只守清高<br>**模式 C（社会/商业）**：行业价格战内卷（恶无限）、组织官僚化、舆论极化与历史周期 |
 | **`heidegger-dasein-advisor`** | 海德格尔《存在与时间》《林中路》《路标》《演讲与论文集》《什么叫思想》《形而上学导论》（附篇名与 `§` 节号） | **存在解蔽引擎** | **模式 A（此在）**：按社会时钟走完却突然空虚像 NPC、刷手机/排满日程麻醉、无名虚空（畏）、时间焦虑<br>**模式 B（技术/AI）**：AI 替代焦虑、被 KPI/数据化/流量化窒息（座架/持存物）、信息过载丧失思考与创作枯竭 |
 | **`sartre-freedom-advisor`** | 萨特《存在与虚无》《存在主义是一种人道主义》《方法问题》《禁闭》《脏手》《苍蝇》《恶心》（附卷章/场次与法文词） | **自欺拆解与介入引擎** | **模式 A（个体）**：宿命借口（「性格就这样/大环境逼的」）、角色扮演成瘾、他者凝视客体化、中产正经人空壳反胃<br>**模式 B（介入）**：职场/商业洁癖逃避（脏手抉择）、沉溺过去错误的无止境悔罪、匮乏与结构制约下找行动支点 |
+| **`kierkegaard-existential-advisor`** | 克尔凯郭尔《非此即彼》《致死的疾病》《恐惧的概念》《畏惧与颤栗》《重复》《最后的、非科学性的附言》《爱的作为》等 12 册（附卷章与丹麦文词） | **人生阶段与跃迁引擎** | **模式 A（审美与绝望）**：追逐新鲜感却空虚倦怠、选项悬浮怕承诺（「既要又要」）、自我撕裂（麻木/厌己嫉妒/过度掌控/幻想不落地）<br>**模式 B（眩晕与跃迁）**：面对可能性的莫名恐慌（自由的眩晕）、利弊算尽仍无解的孤独抉择（飞跃与悬置伦理） |
 
 ---
 
@@ -26,7 +27,7 @@
 支持所有兼容 Agent Skills 规范的客户端（Claude Code、Cursor、Antigravity、Codex、Cline、Windsurf 等）：
 
 ```bash
-# 一键安装全部 4 个哲学 Skills（推荐）
+# 一键安装全部 5 个哲学 Skills（推荐）
 npx -y skills add 2AndreyZ/Dialectic -g --all
 ```
 
@@ -37,6 +38,7 @@ npx -y skills add 2AndreyZ/Dialectic -g --skill kant-life-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill hegel-dialectic-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill heidegger-dasein-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill sartre-freedom-advisor
+npx -y skills add 2AndreyZ/Dialectic -g --skill kierkegaard-existential-advisor
 ```
 
 ---
@@ -71,13 +73,21 @@ Dialectic/
     │       ├── 03-gestell-and-tech-modernity.md
     │       ├── 04-thinking-art-and-dwelling.md
     │       └── 05-citation-map.md
-    └── sartre-freedom-advisor/               # 萨特：存在主义与自由行动剖析引擎
+    ├── sartre-freedom-advisor/               # 萨特：存在主义与自由行动剖析引擎
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── 01-bad-faith-and-freedom.md
+    │       ├── 02-gaze-and-fundamental-project.md
+    │       ├── 03-dirty-hands-and-engagement.md
+    │       ├── 04-situation-praxis-and-method.md
+    │       └── 05-citation-map.md
+    └── kierkegaard-existential-advisor/      # 克尔凯郭尔：存在哲学与主体跃迁引擎
         ├── SKILL.md
         └── references/
-            ├── 01-bad-faith-and-freedom.md
-            ├── 02-gaze-and-fundamental-project.md
-            ├── 03-dirty-hands-and-engagement.md
-            ├── 04-situation-praxis-and-method.md
+            ├── 01-aesthetic-and-either-or.md
+            ├── 02-despair-and-self-synthesis.md
+            ├── 03-anxiety-and-leap.md
+            ├── 04-subjectivity-and-love.md
             └── 05-citation-map.md
 ```
 
@@ -97,6 +107,9 @@ Dialectic/
 - **萨特视角**：
   > 我在国企干了 6 年，嘴上说讨厌形式主义，每次拒掉外部高薪又说「我性格怕变动、有房贷没办法」，其实最怕跳出去被裁后被父母和前同事笑话，帮我拆穿一下。
   > 行业预算砍了三成，老板让我从 12 人团队里裁 3 个人，我觉得裁人太脏想自己辞职保持清白，可又知道新经理来了裁得更狠，怎么选？
+- **克尔凯郭尔视角**：
+  > 手里有两份还行的工作和一段两年的感情，总觉得外面还有更好的，一直留着退路不肯定下来，越拖越空虚。
+  > 我想辞掉国企去做冷门手工品牌，利弊表和现金流测算做了三个月，结论依然是高风险、全家反对，道理全懂，但每次要签离职单就莫名发怵。
 
 ---
 
