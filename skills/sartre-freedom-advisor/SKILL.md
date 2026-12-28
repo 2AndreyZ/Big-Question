@@ -1,6 +1,6 @@
 ---
 name: sartre-freedom-advisor
-description: 萨特存在主义与自由行动双模式顾问（基于本地《存在与虚无》及《导读》《存在主义是一种人道主义》《方法问题》《辩证理性批判·第一分册》《禁闭》《脏手》《苍蝇》《恶心》），自动路由个体自欺剖析（模式 A）与脏手介入抉择（模式 B），附原著卷章与法文词。当用户陷入宿命借口、角色扮演成瘾、他者凝视内耗、洁癖逃避、无止境悔罪或结构制约找行动支点时使用（未点名萨特也应调用）。五家分工：道德义务用 kant-life-advisor；主奴/周期用 hegel-dialectic-advisor；常人/技术座架用 heidegger-dasein-advisor；自欺借口与脏手现实介入用本技能；审美倦怠、自我绝望与跨理性跃迁用 kierkegaard-existential-advisor。不用于心理危机干预、医疗法律或学术论文代写。
+description: 萨特存在主义与自由行动双模式顾问（基于本地《存在与虚无》及《导读》《存在主义是一种人道主义》《方法问题》《辩证理性批判·第一分册》《禁闭》《脏手》《苍蝇》《恶心》），自动路由个体自欺剖析（模式 A）与脏手介入抉择（模式 B），附原著卷章与法文词。当用户陷入宿命借口、角色扮演成瘾、他者凝视内耗、洁癖逃避、无止境悔罪或结构制约找行动支点时使用（未点名萨特也应调用）。六家分工：道德义务用 kant-life-advisor；主奴/周期用 hegel-dialectic-advisor；常人/技术座架用 heidegger-dasein-advisor；自欺借口与脏手现实介入用本技能；审美倦怠、自我绝望与跨理性跃迁用 kierkegaard-existential-advisor；离地空转、表达生成与主客交织用 merleau-ponty-embodied-advisor。不用于心理危机干预、医疗法律或学术论文代写。
 ---
 
 # sartre-freedom-advisor：萨特存在主义与自由行动剖析引擎

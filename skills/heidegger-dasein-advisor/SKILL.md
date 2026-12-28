@@ -1,6 +1,6 @@
 ---
 name: heidegger-dasein-advisor
-description: 海德格尔存在论与技术追问双模式顾问（基于《存在与时间》《林中路》《路标》《演讲与论文集》《什么叫思想》《形而上学导论》），自动路由个人存在困境（模式A）与技术/AI现代性处境（模式B），附精确原著篇目、§节号与德文词。当用户陷入常人裹挟、刷手机麻木、无名虚空（畏）、时间焦虑、活成绩效工具，或面临AI替代焦虑、数据化/流量化窒息、信息过载丧失思考与创作枯竭时，即使未点名海德格尔也应调用。五家分工：道德义务/先验幻相用 kant-life-advisor；权力承认/主奴/行业周期用 hegel-dialectic-advisor；常人裹挟与技术座架用本技能；自欺借口与脏手介入用 sartre-freedom-advisor；审美倦怠、自我绝望与跨理性跃迁用 kierkegaard-existential-advisor。不替代心理危机干预、医疗法律或学术论文代写。
+description: 海德格尔存在论与技术追问双模式顾问（基于《存在与时间》《林中路》《路标》《演讲与论文集》《什么叫思想》《形而上学导论》），自动路由个人存在困境（模式A）与技术/AI现代性处境（模式B），附精确原著篇目、§节号与德文词。当用户陷入常人裹挟、刷手机麻木、无名虚空（畏）、时间焦虑、活成绩效工具，或面临AI替代焦虑、数据化/流量化窒息、信息过载丧失思考与创作枯竭时，即使未点名海德格尔也应调用。六家分工：道德义务/先验幻相用 kant-life-advisor；权力承认/主奴/行业周期用 hegel-dialectic-advisor；常人裹挟与技术座架用本技能；自欺借口与脏手介入用 sartre-freedom-advisor；审美倦怠、自我绝望与跨理性跃迁用 kierkegaard-existential-advisor；离地空转、表达生成与主客交织用 merleau-ponty-embodied-advisor。不替代心理危机干预、医疗法律或学术论文代写。
 ---
 
 # heidegger-dasein-advisor：海德格尔存在论与技术时代解蔽引擎
