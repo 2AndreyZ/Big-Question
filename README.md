@@ -1,6 +1,6 @@
 # Dialectic
 
-**Continental Philosophy Agent Skills Sextet** — 欧陆哲学六大家（康德、黑格尔、海德格尔、萨特、克尔凯郭尔、梅洛-庞蒂）AI 顾问技能集（公开纯文本版）。
+**Continental Philosophy & Love Philosophy Agent Skills Collection** — 欧陆哲学六大家（康德、黑格尔、海德格尔、萨特、克尔凯郭尔、梅洛-庞蒂）+ 爱情与亲密关系深度导航（`navigating-love`）AI 顾问技能集（公开纯文本版，共 7 个 Skills）。
 
 将康德、黑格尔、海德格尔、萨特、克尔凯郭尔、梅洛-庞蒂六位哲学家的经典著作体系，转化为六套可对话、可路由、可检验的冷峻剖析 Agent Skills。**拒绝鸡汤、拒绝情绪按摩、拒绝空洞口号**——通过先定界反问、再精准调用原著概念拆解处境，最终交付带真实代价的现实路径与可核验的原著出处。
 
@@ -8,9 +8,9 @@
 
 ---
 
-## 一眼分清：六个 Skill 各自解决什么问题？
+## 一眼分清：七个 Skill 各自解决什么问题？
 
-**康德审前提与义务，黑格尔剖结构与矛盾，海德格尔照存在与技术，萨特破自欺与脏手介入，克尔凯郭尔治审美倦怠、自我绝望与跨理性跃迁，梅洛-庞蒂破离地空转、打通表达生成与主客交织场域。**
+**康德审前提与义务，黑格尔剖结构与矛盾，海德格尔照存在与技术，萨特破自欺与脏手介入，克尔凯郭尔治审美倦怠、自我绝望与跨理性跃迁，梅洛-庞蒂破离地空转、打通表达生成与主客交织场域；`navigating-love` 专攻爱情与亲密关系困境（内置最高优先级安全护栏）。**
 
 | Skill | 哲学底座 | 核心隐喻 | 专治哪类问题 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | **`sartre-freedom-advisor`** | 萨特《存在与虚无》《存在主义是一种人道主义》《方法问题》《禁闭》《脏手》《苍蝇》《恶心》（附卷章/场次与法文词） | **自欺拆解与介入引擎** | **模式 A（个体）**：宿命借口（「性格就这样/大环境逼的」）、角色扮演成瘾、他者凝视客体化、中产正经人空壳反胃<br>**模式 B（介入）**：职场/商业洁癖逃避（脏手抉择）、沉溺过去错误的无止境悔罪、匮乏与结构制约下找行动支点 |
 | **`kierkegaard-existential-advisor`** | 克尔凯郭尔《非此即彼》《致死的疾病》《恐惧的概念》《畏惧与颤栗》《重复》《最后的、非科学性的附言》《爱的作为》等 12 册（附卷章与丹麦文词） | **人生阶段与跃迁引擎** | **模式 A（审美与绝望）**：追逐新鲜感却空虚倦怠、选项悬浮怕承诺（「既要又要」）、自我撕裂（麻木/厌己嫉妒/过度掌控/幻想不落地）<br>**模式 B（眩晕与跃迁）**：面对可能性的莫名恐慌（自由的眩晕）、利弊算尽仍无解的孤独抉择（飞跃与悬置伦理） |
 | **`merleau-ponty-embodied-advisor`** | 梅洛-庞蒂《知觉现象学》《可见的与不可见的》《眼与心》《意义与无意义》《符号》《行为的结构》《知觉的首要性》《辩证法的历险》及《隐喻的身体》共 9 部（附卷章与法文词） | **具身认知与情境感知引擎** | **模式 A（具身与表达）**：大脑空转分析瘫痪、等想完美再动笔的写稿/创作卡壳、满嘴二手黑话、身心钝感与压力下的冲动代偿<br>**模式 B（交织与场域）**：带团队越管越僵（俯瞰思维）、只看显性数据忽略背景留白（可见/不可见）、头痛医头的机械线性归因与模糊局势教条 |
+| **`navigating-love`** | 9 部爱情哲学经典（柏拉图《会饮篇》《斐德若篇》、巴迪欧《爱的多重奏》、韩炳哲《爱欲之死》、伊娃·易洛思《爱，为什么痛？》、马尔库塞《爱欲与文明》、罗兰·巴特《恋人絮语》、萨特《存在与虚无》、弗洛姆《爱的艺术》）+ 现代关系心理学（EFT、戈特曼、bell hooks） | **爱欲导航与关系安全护栏** | **P0 熔断**：暴力、煤气灯、间歇性强化（PUA）、孤立控制止损<br>**P1 专题**：相亲/交友疲惫、回消息焦虑与追逃循环、讨好/控制主客体博弈、彩礼/房产现实利益协商、分合承诺抉择、长期相处冲突修复与爱情哲学思辨 |
 
 ---
 
@@ -28,7 +29,7 @@
 支持所有兼容 Agent Skills 规范的客户端（Claude Code、Cursor、Antigravity、Codex、Cline、Windsurf 等）：
 
 ```bash
-# 一键安装全部 6 个哲学 Skills（推荐）
+# 一键安装全部 7 个 Skills（推荐）
 npx -y skills add 2AndreyZ/Dialectic -g --all
 ```
 
@@ -41,6 +42,7 @@ npx -y skills add 2AndreyZ/Dialectic -g --skill heidegger-dasein-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill sartre-freedom-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill kierkegaard-existential-advisor
 npx -y skills add 2AndreyZ/Dialectic -g --skill merleau-ponty-embodied-advisor
+npx -y skills add 2AndreyZ/Dialectic -g --skill navigating-love
 ```
 
 ---
@@ -91,14 +93,23 @@ Dialectic/
     │       ├── 03-anxiety-and-leap.md
     │       ├── 04-subjectivity-and-love.md
     │       └── 05-citation-map.md
-    └── merleau-ponty-embodied-advisor/       # 梅洛-庞蒂：具身认知与情境感知引擎
+    ├── merleau-ponty-embodied-advisor/       # 梅洛-庞蒂：具身认知与情境感知引擎
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── 01-body-subject-and-intentional-arc.md
+    │       ├── 02-expression-speech-and-primordial-vision.md
+    │       ├── 03-flesh-chiasm-and-intersubjectivity.md
+    │       ├── 04-gestalt-structure-and-ambiguity.md
+    │       └── 05-citation-map.md
+    └── navigating-love/                      # 爱情与亲密关系深度导航（含 P0 安全护栏）
         ├── SKILL.md
         └── references/
-            ├── 01-body-subject-and-intentional-arc.md
-            ├── 02-expression-speech-and-primordial-vision.md
-            ├── 03-flesh-chiasm-and-intersubjectivity.md
-            ├── 04-gestalt-structure-and-ambiguity.md
-            └── 05-citation-map.md
+            ├── safety-and-boundaries.md
+            ├── modern-dating-fatigue.md
+            ├── anxiety-and-signs.md
+            ├── power-and-freedom.md
+            ├── commitment-and-eros.md
+            └── everyday-practice.md
 ```
 
 ---
@@ -123,6 +134,9 @@ Dialectic/
 - **梅洛-庞蒂视角**：
   > 我打算写一篇深度复盘自己三年创业的长文，大纲改了八版、参考了十几篇爆款框架，可每次打开文档还是写不出来，写两句就嫌太土删掉，已经卡了一个月。
   > 我带 15 人产品团队推行了严苛 KPI 后报表全绿灯，但开会没人说真话、功能手感稀烂，我在想是不是考核项还不够细，打算再加两项质量扣分项。
+- **爱情与亲密关系导航（`navigating-love`）**：
+  > 异地半年，对方最近换项目经常晚上十点才简短回消息，我每天下班盯着聊天框越等越慌、忍不住连环追问，结果他越来越沉默，说我让他喘不过气，怎么办？
+  > 谈了三年准备结婚，卡在 28 万彩礼和婚前全款房加名上，她说怕婚后没保障，但我家拿钱会背债，我们是不是三观不合该分了？
 
 ---
 
