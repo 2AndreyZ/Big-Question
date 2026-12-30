@@ -1,4 +1,4 @@
-# Dialectic
+# Big Question
 
 **Continental Philosophy & Love Philosophy Agent Skills Collection** — 欧陆哲学六大家（康德、黑格尔、海德格尔、萨特、克尔凯郭尔、梅洛-庞蒂）+ 爱情与亲密关系深度导航（`navigating-love`）AI 顾问技能集（公开纯文本版，共 7 个 Skills）。
 
@@ -30,19 +30,19 @@
 
 ```bash
 # 一键安装全部 7 个 Skills（推荐）
-npx -y skills add 2AndreyZ/Dialectic -g --all
+npx -y skills add 2AndreyZ/Big-Question -g --all
 ```
 
 也可以按需单独安装其中某一个：
 
 ```bash
-npx -y skills add 2AndreyZ/Dialectic -g --skill kant-life-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill hegel-dialectic-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill heidegger-dasein-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill sartre-freedom-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill kierkegaard-existential-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill merleau-ponty-embodied-advisor
-npx -y skills add 2AndreyZ/Dialectic -g --skill navigating-love
+npx -y skills add 2AndreyZ/Big-Question -g --skill kant-life-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill hegel-dialectic-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill heidegger-dasein-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill sartre-freedom-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill kierkegaard-existential-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill merleau-ponty-embodied-advisor
+npx -y skills add 2AndreyZ/Big-Question -g --skill navigating-love
 ```
 
 ---
@@ -50,7 +50,7 @@ npx -y skills add 2AndreyZ/Dialectic -g --skill navigating-love
 ## 仓库目录结构
 
 ```text
-Dialectic/
+Big-Question/
 ├── README.md
 └── skills/
     ├── kant-life-advisor/                    # 康德：理性法庭人生顾问
